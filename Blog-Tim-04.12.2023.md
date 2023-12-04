@@ -1,3 +1,0 @@
--created git account
--created codespace and public repository
--created wiki and discussions
